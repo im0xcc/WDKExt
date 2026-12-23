@@ -36,9 +36,14 @@ namespace wdk
         Windows10_20H2,             // 10.0.19042
         Windows10_21H1,             // 10.0.19043
         Windows10_21H2,             // 10.0.19044
+        Windows10_22H2,             // 10.0.19045
 
         Windows11,                  // 10.0.22000
         Windows11_21H2 = Windows11, // 10.0.22000
+        Windows11_22H2,             // 10.0.22621
+        Windows11_23H2,             // 10.0.22631
+        Windows11_24H2,             // 10.0.26100
+        Windows11_25H2,             // 10.0.26200
 
         WindowsMax,
     };
@@ -203,3 +208,11 @@ namespace wdk
 #include "Rtl\build_18363.inl"
 #include "Rtl\build_19041.inl"
 #include "Rtl\build_19042.inl"
+#include "Rtl\build_19043.inl"
+#include "Rtl\build_19044.inl"
+#include "Rtl\build_19045.inl"
+#include "Rtl\build_22000.inl"
+#include "Rtl\build_22621.inl"
+#include "Rtl\build_22631.inl"
+#include "Rtl\build_26100.inl"
+#include "Rtl\build_26200.inl"

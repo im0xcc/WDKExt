@@ -147,8 +147,23 @@ namespace wdk
             case 19044:
                 NtSystemVersion = SystemVersion::Windows10_21H2;
                 break;
+            case 19045:
+                NtSystemVersion = SystemVersion::Windows10_22H2;
+                break;
             case 22000:
                 NtSystemVersion = SystemVersion::Windows11;
+                break;
+            case 22621:
+                NtSystemVersion = SystemVersion::Windows11_22H2;
+                break;
+            case 22631:
+                NtSystemVersion = SystemVersion::Windows11_23H2;
+                break;
+            case 26100:
+                NtSystemVersion = SystemVersion::Windows11_24H2;
+                break;
+            case 26200:
+                NtSystemVersion = SystemVersion::Windows11_25H2;
                 break;
             }
 

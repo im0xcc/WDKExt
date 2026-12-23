@@ -187,6 +187,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vRundownProtect = &reinterpret_cast<wdk::build_19041::PETHREAD>(aThread)->RundownProtect;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vRundownProtect = &reinterpret_cast<wdk::build_19043::PETHREAD>(aThread)->RundownProtect;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_19044::PETHREAD>(aThread)->RundownProtect;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_19045::PETHREAD>(aThread)->RundownProtect;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_22000::PETHREAD>(aThread)->RundownProtect;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_22621::PETHREAD>(aThread)->RundownProtect;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_22631::PETHREAD>(aThread)->RundownProtect;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_26100::PETHREAD>(aThread)->RundownProtect;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_26200::PETHREAD>(aThread)->RundownProtect;
+                break;
+#endif
             }
 
             return vRundownProtect;
@@ -244,6 +278,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vFlags = reinterpret_cast<wdk::build_19041::PETHREAD>(aThread)->CrossThreadFlags;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vFlags = reinterpret_cast<wdk::build_19043::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vFlags = reinterpret_cast<wdk::build_19044::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vFlags = reinterpret_cast<wdk::build_19045::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vFlags = reinterpret_cast<wdk::build_22000::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vFlags = reinterpret_cast<wdk::build_22621::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vFlags = reinterpret_cast<wdk::build_22631::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vFlags = reinterpret_cast<wdk::build_26100::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vFlags = reinterpret_cast<wdk::build_26200::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
             }
 
             if (!IsWindows8OrGreater())
@@ -345,6 +413,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vFlags = &reinterpret_cast<wdk::build_19041::PETHREAD>(aThread)->CrossThreadFlags;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vFlags = &reinterpret_cast<wdk::build_19043::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vFlags = &reinterpret_cast<wdk::build_19044::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vFlags = &reinterpret_cast<wdk::build_19045::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vFlags = &reinterpret_cast<wdk::build_22000::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vFlags = &reinterpret_cast<wdk::build_22621::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vFlags = &reinterpret_cast<wdk::build_22631::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vFlags = &reinterpret_cast<wdk::build_26100::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vFlags = &reinterpret_cast<wdk::build_26200::PETHREAD>(aThread)->CrossThreadFlags;
+                break;
+#endif
             }
 
             if (vFlags)
@@ -459,6 +561,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vStartAddress = reinterpret_cast<wdk::build_19041::PETHREAD>(aThread)->StartAddress;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vStartAddress = reinterpret_cast<wdk::build_19043::PETHREAD>(aThread)->StartAddress;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vStartAddress = reinterpret_cast<wdk::build_19044::PETHREAD>(aThread)->StartAddress;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vStartAddress = reinterpret_cast<wdk::build_19045::PETHREAD>(aThread)->StartAddress;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vStartAddress = reinterpret_cast<wdk::build_22000::PETHREAD>(aThread)->StartAddress;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vStartAddress = reinterpret_cast<wdk::build_22621::PETHREAD>(aThread)->StartAddress;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vStartAddress = reinterpret_cast<wdk::build_22631::PETHREAD>(aThread)->StartAddress;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vStartAddress = reinterpret_cast<wdk::build_26100::PETHREAD>(aThread)->StartAddress;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vStartAddress = reinterpret_cast<wdk::build_26200::PETHREAD>(aThread)->StartAddress;
+                break;
+#endif
             }
 
             return vStartAddress;
@@ -516,6 +652,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vExitStatus = reinterpret_cast<wdk::build_19041::PETHREAD>(aThread)->ExitStatus;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vExitStatus = reinterpret_cast<wdk::build_19043::PETHREAD>(aThread)->ExitStatus;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vExitStatus = reinterpret_cast<wdk::build_19044::PETHREAD>(aThread)->ExitStatus;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vExitStatus = reinterpret_cast<wdk::build_19045::PETHREAD>(aThread)->ExitStatus;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vExitStatus = reinterpret_cast<wdk::build_22000::PETHREAD>(aThread)->ExitStatus;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vExitStatus = reinterpret_cast<wdk::build_22621::PETHREAD>(aThread)->ExitStatus;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vExitStatus = reinterpret_cast<wdk::build_22631::PETHREAD>(aThread)->ExitStatus;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vExitStatus = reinterpret_cast<wdk::build_26100::PETHREAD>(aThread)->ExitStatus;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vExitStatus = reinterpret_cast<wdk::build_26200::PETHREAD>(aThread)->ExitStatus;
+                break;
+#endif
             }
 
             return vExitStatus;

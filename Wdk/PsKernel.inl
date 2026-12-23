@@ -371,6 +371,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vRundownProtect = &reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->RundownProtect;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vRundownProtect = &reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->RundownProtect;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->RundownProtect;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->RundownProtect;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->RundownProtect;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->RundownProtect;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->RundownProtect;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->RundownProtect;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vRundownProtect = &reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->RundownProtect;
+                break;
+#endif
             }
 
             return vRundownProtect;
@@ -428,6 +462,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vSectionObject = reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->SectionObject;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vSectionObject = reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->SectionObject;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vSectionObject = reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->SectionObject;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vSectionObject = reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->SectionObject;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vSectionObject = reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->SectionObject;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vSectionObject = reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->SectionObject;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vSectionObject = reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->SectionObject;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vSectionObject = reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->SectionObject;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vSectionObject = reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->SectionObject;
+                break;
+#endif
             }
 
             return vSectionObject;
@@ -485,6 +553,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vFlags = reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->Flags;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vFlags = reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->Flags;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vFlags = reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->Flags;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vFlags = reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->Flags;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vFlags = reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vFlags = reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vFlags = reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vFlags = reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vFlags = reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
             }
 
             return vFlags;
@@ -542,6 +644,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vFlags = &reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->Flags;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vFlags = &reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->Flags;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vFlags = &reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->Flags;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vFlags = &reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->Flags;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vFlags = &reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vFlags = &reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vFlags = &reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vFlags = &reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vFlags = &reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
             }
 
             if (vFlags)
@@ -604,6 +740,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vFlags = &reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->Flags;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vFlags = &reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->Flags;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vFlags = &reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->Flags;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vFlags = &reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->Flags;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vFlags = &reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vFlags = &reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vFlags = &reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vFlags = &reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vFlags = &reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->Flags;
+                break;
+#endif
             }
 
             if (vFlags)
@@ -666,6 +836,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vExitTime = &reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->ExitTime;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vExitTime = &reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->ExitTime;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vExitTime = &reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->ExitTime;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vExitTime = &reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->ExitTime;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vExitTime = &reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->ExitTime;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vExitTime = &reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->ExitTime;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vExitTime = &reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->ExitTime;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vExitTime = &reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->ExitTime;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vExitTime = &reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->ExitTime;
+                break;
+#endif
             }
 
             if (vExitTime)
@@ -726,6 +930,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vActiveThreads = reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->ActiveThreads;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vActiveThreads = reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->ActiveThreads;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vActiveThreads = reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->ActiveThreads;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vActiveThreads = reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->ActiveThreads;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vActiveThreads = reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->ActiveThreads;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vActiveThreads = reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->ActiveThreads;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vActiveThreads = reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->ActiveThreads;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vActiveThreads = reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->ActiveThreads;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vActiveThreads = reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->ActiveThreads;
+                break;
+#endif
             }
 
             return vActiveThreads;
@@ -783,6 +1021,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vExitStatus = reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->LastThreadExitStatus;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vExitStatus = reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->LastThreadExitStatus;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vExitStatus = reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->LastThreadExitStatus;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vExitStatus = reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->LastThreadExitStatus;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vExitStatus = reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->LastThreadExitStatus;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vExitStatus = reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->LastThreadExitStatus;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vExitStatus = reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->LastThreadExitStatus;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vExitStatus = reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->LastThreadExitStatus;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vExitStatus = reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->LastThreadExitStatus;
+                break;
+#endif
             }
 
             return vExitStatus;
@@ -840,6 +1112,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vDebugPort = &reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->DebugPort;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vDebugPort = &reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->DebugPort;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vDebugPort = &reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->DebugPort;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vDebugPort = &reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->DebugPort;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vDebugPort = &reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->DebugPort;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vDebugPort = &reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->DebugPort;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vDebugPort = &reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->DebugPort;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vDebugPort = &reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->DebugPort;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vDebugPort = &reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->DebugPort;
+                break;
+#endif
             }
 
             if (vDebugPort)
@@ -903,6 +1209,40 @@ namespace wdk
             case wdk::SystemVersion::Windows10_2004:
                 vPort = reinterpret_cast<wdk::build_19041::PEPROCESS>(aProcess)->ExceptionPortValue;
                 break;
+            case wdk::SystemVersion::Windows10_21H1:
+                vPort = reinterpret_cast<wdk::build_19043::PEPROCESS>(aProcess)->ExceptionPortValue;
+                break;
+            case wdk::SystemVersion::Windows10_21H2:
+                vPort = reinterpret_cast<wdk::build_19044::PEPROCESS>(aProcess)->ExceptionPortValue;
+                break;
+            case wdk::SystemVersion::Windows10_22H2:
+                vPort = reinterpret_cast<wdk::build_19045::PEPROCESS>(aProcess)->ExceptionPortValue;
+                break;
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_21H2:
+                vPort = reinterpret_cast<wdk::build_22000::PEPROCESS>(aProcess)->ExceptionPortValue;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_22H2:
+                vPort = reinterpret_cast<wdk::build_22621::PEPROCESS>(aProcess)->ExceptionPortValue;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_23H2:
+                vPort = reinterpret_cast<wdk::build_22631::PEPROCESS>(aProcess)->ExceptionPortValue;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_24H2:
+                vPort = reinterpret_cast<wdk::build_26100::PEPROCESS>(aProcess)->ExceptionPortValue;
+                break;
+#endif
+#ifdef _WIN64
+            case wdk::SystemVersion::Windows11_25H2:
+                vPort = reinterpret_cast<wdk::build_26200::PEPROCESS>(aProcess)->ExceptionPortValue;
+                break;
+#endif
             }
 
             return (PVOID)vPort;
